@@ -1,0 +1,147 @@
+## Project Details - GradeScale
+
+Grading essays is a time-consuming task for university professors, often leading to delays in providing feedback to students. Additionally, subjective biases may influence grading consistency. To address these challenges, we aim to develop an automated essay grading system powered by Natural Language Processing (NLP) techniques. This system will enable professors to assess students' essays efficiently, provide timely feedback, and identify areas for improvement, ultimately enhancing the grading process and learning outcomes.
+
+Key features include user authentication to ensure security and privacy, essay submission supporting text or document formats, and rigorous analysis including word count verification, keyword identification, and fact-checking capabilities. Additionally, the system evaluates grammar coherence and vocabulary usage to ensure high-quality assessments. By streamlining the grading process, this system aims to provide timely feedback to students while enhancing grading consistency and ultimately improving learning outcomes.
+
+## Purpose of the Project
+
+Primary: To streamline the essay grading process for university professors while ensuring fairness, consistency, and prompt feedback for students. 
+
+- To develop an automated grading system, reducing the time and effort required for essay assessment.
+- Implement NLP algorithms to accurately analyze the content, structure, and coherence of essays.
+- Provide timely feedback to students to facilitate their learning process.
+- Minimize subjective biases in grading by employing objective NLP-based evaluation techniques.
+- Design an intuitive and user-friendly interface for professors to interact with the grading system.
+
+## Team Members
+
+### Client Team
+Project Manager - Diya Sharma
+<br>Business Analyst - Abhinav
+<br>User Experience (UX) Researcher - Abhinav
+<br>Quality Assurance (QA) Tester - Aqeel
+<br>Documentation Specialist - Faaizah
+
+### Development Team
+Project Manager - Mohamed Firas
+<br>Team Lead - Prathamesh 
+<br>Frontend Developer - Sarah & Prathamesh
+<br>Backend Developers - Rahul & Prathamesh
+<br>Data Scientist - Mujtaba, Rajdeep, Zubair & Rahul
+<br>Tester - Manas
+<br>DevOps Engineer - Rehman
+
+## Minimum Viable Product (MVP) Guidance Document for GradeScale
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/hp/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/hp/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Aptos Narrow", sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{white-space:normal;}
+.xl66
+	{text-align:center;
+	background:#DAF2D0;
+	mso-pattern:black none;}
+.xl67
+	{background:#C0E6F5;
+	mso-pattern:black none;}
+-->
+
+</head>
+
+<body link="#467886" vlink="#96607D">
+
+
+Feature | Requirement
+-- | --
+Core Requirements
+User authentication | Mandatory
+Essay submission supporting text, Word,   and PDF formats | Mandatory
+Rigorous   analysis including word count verification, keyword identification, and   fact-checking | Mandatory
+Grammar coherence and vocabulary usage   evaluation | Mandatory
+Automatic grading and grading report   generation | Mandatory
+Emailing   users about queries submitted in Contact Forms, and Subscription Plans | Mandatory
+Subscription and   Usability Features
+User subscription plans (Basic, Premium) | Mandatory
+User-friendly interface (Designs by   Client Team) | Mandatory
+Grading   report generation with detailed feedback - Payment gateway integration for   premium plans | Suggested
+Upcoming Features
+Automated feedback generation | Future Suggestion
+Integration with learning management   systems | Future Suggestion
+Adaptive learning algorithms for   personalized feedback | Future Suggestion
+
+
+
+</body>
+
+</html>
+
+## Webpages for GradeScale
+
+1. Home: Introduce the GradeScale platform and its features.
+2. About Us: Provide information about the company and its mission.
+3. Login/Register: User authentication and registration page.
+4.  Contact: Contact form for support inquiries.
+5. Uploading Page: Essay submission form with upload functionality.
+6. Submission Page: Confirmation page after essay submission.
+7. Grading Page: Displays grades and feedback for submitted essays.
+8. Grading Report: Detailed report on essay analysis and grading.
+9. Get Pricing: Subscription plans and pricing information.
+10. Terms and Privacy Policy: Legal information.
+11. Careers: Information about job opportunities at GradeScale.
+
+## Architecture Overview
+
+## API Documentation
+
+## Deployment Instructions
+
+## Testing Guidelines
+
+## Resources & References
