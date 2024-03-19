@@ -170,13 +170,13 @@ Adaptive learning algorithms for   personalized feedback | Future Suggestion
 
 ### Backend Testing: Python's unit test framework for unit testing.
 User Authentication: Test user registration, login, and logout functionality.
-Grading Model: Validate grading algorithm accuracy and relevance checking functionality.
-Database Management: Verify CRUD operations for user data and essay submissions.
+<br>Grading Model: Validate grading algorithm accuracy and relevance checking functionality.
+<br>Database Management: Verify CRUD operations for user data and essay submissions.
 
 ### Frontend Testing: Selenium WebDriver for automated UI testing. 
-Homepage: Verify layout, navigation links, and content display.
-Login/Signup Screens: Validate input fields, form submission, and authentication processes.
-Error Handling: Test error messages and validation prompts for invalid inputs.
+<br>Homepage: Verify layout, navigation links, and content display.
+<br>Login/Signup Screens: Validate input fields, form submission, and authentication processes.
+<br>Error Handling: Test error messages and validation prompts for invalid inputs.
 
 
 ## Resources & References
