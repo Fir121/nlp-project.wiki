@@ -140,6 +140,8 @@ Adaptive learning algorithms for   personalized feedback | Future Suggestion
 
 ## Architecture Overview
 
+## Tech Stack
+
 ## API Documentation
 
 ## Deployment Instructions
