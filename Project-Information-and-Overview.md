@@ -142,10 +142,41 @@ Adaptive learning algorithms for   personalized feedback | Future Suggestion
 
 ## Tech Stack
 
+### Backend 
+* Framework: Django - for built-in authentication and ORM capabilities
+* Database: MySQL - for storing user authentication data and essay grading information
+
+### Frontend
+* JavaScript Framework: React - for building dynamic user interfaces
+* CSS Framework: Bootstrap - for styling and layout
+* State Management: Redux - for complex state management, if needed
+
+### Version Control
+* GitHub - for collaborative development, version control, and code review
+
+### Infrastructure Provisioning and Configuration
+* Ansible - for provisioning and configuring infrastructure
+
+### Testing
+* Backend Testing: Python's unit test framework for unit testing.
+* Frontend Testing: Selenium WebDriver for automated UI testing. 
+
+
 ## API Documentation
 
 ## Deployment Instructions
 
 ## Testing Guidelines
+
+### Backend Testing: Python's unit test framework for unit testing.
+User Authentication: Test user registration, login, and logout functionality.
+Grading Model: Validate grading algorithm accuracy and relevance checking functionality.
+Database Management: Verify CRUD operations for user data and essay submissions.
+
+### Frontend Testing: Selenium WebDriver for automated UI testing. 
+Homepage: Verify layout, navigation links, and content display.
+Login/Signup Screens: Validate input fields, form submission, and authentication processes.
+Error Handling: Test error messages and validation prompts for invalid inputs.
+
 
 ## Resources & References
