@@ -174,7 +174,7 @@ User Authentication: Test user registration, login, and logout functionality.
 <br>Database Management: Verify CRUD operations for user data and essay submissions.
 
 ### Frontend Testing: Selenium WebDriver for automated UI testing. 
-<br>Homepage: Verify layout, navigation links, and content display.
+Homepage: Verify layout, navigation links, and content display.
 <br>Login/Signup Screens: Validate input fields, form submission, and authentication processes.
 <br>Error Handling: Test error messages and validation prompts for invalid inputs.
 
