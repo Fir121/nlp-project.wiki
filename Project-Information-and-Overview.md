@@ -191,3 +191,11 @@ Homepage: Verify layout, navigation links, and content display.
 
 
 ## Resources & References
+
+Designs:
+* [Figma Grade Score Designs](https://www.figma.com/file/aeI1xDkmSGcGHPa2uhND0V/NLP-Assigment?type=design&node-id=0-1&mode=design)
+
+NLP Model:
+* [sentence-transformers/all-MiniLM-L6-v2 (Accuracy, Organization)](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
+* [clips/mfaq (Relevance)](https://huggingface.co/clips/mfaq)
+* [aisingapore/coherence-momentum (Coherance)](https://huggingface.co/aisingapore/coherence-momentum)
