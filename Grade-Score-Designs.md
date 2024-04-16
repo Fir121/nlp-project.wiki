@@ -36,6 +36,11 @@ Additionally, the designs can be accessed at: [Figma Grade Score Designs](https:
 
 <img src="https://github.com/Fir121/nlp-project/assets/37416458/14d746d5-619e-4b4a-8ead-3eeb4b6c865d" width=50% height=50%>
 
+# Grading Report
+
+<img src="https://github.com/Fir121/nlp-project/assets/37416458/c319ca6a-8982-477e-91e9-9bdfe01abaa4" width=35% height=35%>
+
+
 
 
 
