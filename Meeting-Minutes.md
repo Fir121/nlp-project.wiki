@@ -46,3 +46,43 @@ The following were discussed in the meeting:
 Next Steps:
 * Completion of the remaining webpage designs.
 * Share the MVP with the development team.
+
+
+## March 19, 2024
+
+Attendees: Dr. Elakkiya, Client & Development Team
+
+The following were discussed in the meeting:
+- Progress of both teams.
+- Designs were discussed, and it was suggested to make it dynamic.
+- Testing had to be performed by the client team.
+- Development Team suggested including the pricing plan on the home page.
+- Frontend Team presented two webpages - Home Page and Sign Up.
+- Database team can proceed once Database schema is given by the Client(pending).
+- NLP team presented an accuracy checking model using sentence-transformers/all-MiniLM-L6-v2.
+
+Next Steps:
+* Add designs to the repo.
+* Check the possibility of displaying the pricing in the homepage.
+* Provide database requirements to the Database team.
+* Tester should check the webpages developed.
+* Complete designing the remaining webpages.
+
+
+## April 16, 2024
+
+Attendees: Development Team
+
+The following were discussed in the meeting:
+- Progress of each team:
+1. Frontend Team - Login, SignUp, and Home webpages have been created.
+2. Backend Team - Login and SignUp endpoints have been created. 
+3. NLP Team - Accuracy, Organization, Coherence, and Relevance Models have been created. 
+
+Next Steps:
+For the next evaluation (scheduled on April 17th), the following were asked to be completed:
+(Alongside the evaluation criteria provided)
+1. Database Team - Make the database schema based on the designs.
+2. Backend Team - Make endpoints for all the pages provided.
+3. Frontend Team - Implement the remaining designs, make the existing designs functional.
+4. Testing & Devops - Go through possible plans, or write codes for testing. (Focus on Research)
