@@ -140,6 +140,17 @@ Adaptive learning algorithms for   personalized feedback | Future Suggestion
 
 ## Architecture Overview
 
+## NLP Model
+
+The NLP solution will be an ensemble of different models and functions. Focusing on the field of theoretical science. With user inputs:- Question, Answer Key, and the answer uploaded by the student.
+
+The designed model will output the following results:
+
+Word Count - A basic check to be within an acceptable range
+Grammar - Usage of some existing NLP models as well as an LLM to correct grammar flagged as incorrect (for feedback purposes).
+General Facts - standalone LLM, will experiment for increased accuracy by connecting it to a textbook database or Google
+Relevance to Answer Key - Vectorization, Cosine Similarity, and several other NLP approaches. 
+
 ## Tech Stack
 
 ### Backend 
