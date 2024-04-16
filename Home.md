@@ -1,1 +1,6 @@
-Welcome to the nlp-project wiki!
+Welcome to the Grade Score's wiki!
+
+Documentations:
+* Project Information and Overview
+* Meeting Minutes
+* Designs
