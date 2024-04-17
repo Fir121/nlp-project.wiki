@@ -75,7 +75,7 @@ Attendees: Development Team
 
 The following were discussed in the meeting:
 - Progress of each team:
-1. Frontend Team - Login, SignUp, and Home webpages have been created.
+1. Frontend Team - Few Pages are remaining to be created.
 2. Backend Team - Login and SignUp endpoints have been created. 
 3. NLP Team - Accuracy, Organization, Coherence, and Relevance Models have been created. 
 
