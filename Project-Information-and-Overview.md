@@ -138,7 +138,6 @@ Adaptive learning algorithms for   personalized feedback | Future Suggestion
 10. Terms and Privacy Policy: Legal information.
 11. Careers: Information about job opportunities at GradeScale.
 
-## Architecture Overview
 
 ## NLP Model
 
@@ -172,8 +171,6 @@ Methodologies for NLP Model:
 * Backend Testing: Python's unit test framework for unit testing.
 * Frontend Testing: Selenium WebDriver for automated UI testing. 
 
-
-## API Documentation
 
 ## Deployment Instructions
 
