@@ -86,3 +86,35 @@ For the next evaluation (scheduled on April 17th), the following were asked to b
 2. Backend Team - Make endpoints for all the pages provided.
 3. Frontend Team - Implement the remaining designs, make the existing designs functional.
 4. Testing & Devops - Go through possible plans, or write codes for testing. (Focus on Research)
+
+
+## April 17, 2024
+
+Attendees: Dr. Elakkiya, Client Team, Development Team
+
+The following were discussed in the meeting:
+1. A few pages are remaining to be designed - submission and uploading pages, privacy policy
+2. Designs were shown, and approved. Frontend team displayed a completed webpages.
+3. Endpoints were created by the backend team.
+4. Testing methodologies were discussed
+
+Next Steps:
+1. Complete the remaining designs.
+2. Make changed to the READ.md file.
+3. Look into using Google and Apple ID to sign up.
+4. Complete the methodologies for the remaining criteria.
+
+
+## April 29, 2024
+
+Attendees: Development Team
+
+The following were discussed in the meeting:
+1. NLP Team - Accuracy, Organization, Grammar, Vocabulary, Relevance, and Coherence checkers have been created.
+2. Frontend Team - All pages have been created.
+
+Next Steps:
+1. NLP Team - Create Punctuation checker and commit changes.
+2. Backend Team - All the integrations are to be done by Monday latest.
+3. Deployment - Look into DigitalOcean.
+4. Testing - coordinate with the Backend team and make unit tests.
