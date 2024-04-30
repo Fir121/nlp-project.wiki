@@ -153,19 +153,17 @@ Methodologies for Evaluation Criteria:
 ## Tech Stack
 
 ### Backend 
-* Framework: Django - for built-in authentication and ORM capabilities
-* Database: MySQL - for storing user authentication data and essay grading information
+* Framework: Flask
+* Database: Sqlite3
 
 ### Frontend
-* JavaScript Framework: React - for building dynamic user interfaces
-* CSS Framework: Bootstrap - for styling and layout
-* State Management: Redux - for complex state management, if needed
+* Jinja with Html & CSS.
 
 ### Version Control
 * GitHub - for collaborative development, version control, and code review
 
 ### Infrastructure Provisioning and Configuration
-* Ansible - for provisioning and configuring infrastructure
+* Digitalocean VPS - Ubuntu 22.04
 
 ### Testing
 * Backend Testing: Python's unit test framework for unit testing.
